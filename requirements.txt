@@ -1,4 +1,4 @@
 requests==2.32.3
 urllib3==2.2.1
 pytest==8.2.0
-pytest-mock==3.14.0l
+pytest-mock==3.14.0
